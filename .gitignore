@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# Project Outputs & Assets
+output_local_buzz/
+assets/
+history_log.txt
+*.mp4
+*.wav
+*.mp3
+*.jpg
+*.png
+
+# API Keys & Secrets (絶対に上げない)
+.env
+config_secret.py
+
+# FFmpeg
+ffmpeg.exe
+
+# OS files
+.DS_Store
+Thumbs.db

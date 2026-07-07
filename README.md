@@ -1,4 +1,4 @@
-# Project Novise: Automated YouTube Shorts Generator
+# Automated Shorts Movie Generator
 
 テキストの生成から、音声合成、画像・動画生成、動画編集までを完全自動化し、ショート動画（縦型動画）を量産するローカルAIシステムです。
 
